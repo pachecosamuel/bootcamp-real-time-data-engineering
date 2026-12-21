@@ -3,6 +3,8 @@ __pycache__/
 *.py[codz]
 *$py.class
 
+settings.json
+
 # C extensions
 *.so
 
@@ -158,6 +160,7 @@ venv/
 ENV/
 env.bak/
 venv.bak/
+.venv
 
 # Conda environments
 conda-meta/
